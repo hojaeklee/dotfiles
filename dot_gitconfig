@@ -1,9 +1,11 @@
 [user]
 	name = Hojae Lee
-	# Personal is the default; the includes below switch work repos.
-	email = hojae.k.lee@gmail.com
 
 # Includes must come AFTER [user]; later settings win.
+# Personal is the default. Emails live in the included files (not in chezmoi),
+# so this public file holds no address.
+[include]
+	path = ~/.gitconfig-personal
 # Work: everything under ~/tbp/, any github-tbp remote (work key, hlee9212),
 # or TBP over HTTPS
 [includeIf "gitdir:~/tbp/"]
